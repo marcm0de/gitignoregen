@@ -1,36 +1,44 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# GitIgnoreGen 🚫
+
+A fast, beautiful `.gitignore` file generator built with Next.js, Tailwind CSS, and Zustand.
+
+![Dark mode by default](https://img.shields.io/badge/theme-dark%20mode-1a1a2e?style=flat-square)
+![25+ templates](https://img.shields.io/badge/templates-25%2B-emerald?style=flat-square)
+
+## Features
+
+- **25+ Technology Templates** — Node, Python, Go, Rust, Java, Swift, React, Next.js, Flutter, and more
+- **Smart Search** — Filter templates by name or category instantly
+- **Quick Combos** — One-click presets like "Full Stack JS", "Python ML", "iOS + Swift"
+- **Combine Templates** — Select multiple templates and merge them into a single `.gitignore`
+- **Syntax-Highlighted Preview** — Live preview with line numbers, color-coded comments and rules
+- **Custom Rules** — Add your own ignore patterns alongside templates
+- **One-Click Copy & Download** — Copy to clipboard or download as `.gitignore`
+- **Dark Mode Default** — Easy on the eyes
+
+## Tech Stack
+
+- [Next.js 16](https://nextjs.org/) (App Router)
+- [Tailwind CSS v4](https://tailwindcss.com/)
+- [Zustand](https://github.com/pmndrs/zustand) for state management
+- [Lucide React](https://lucide.dev/) for icons
+- TypeScript
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+git clone https://github.com/marcm0de/gitignoregen.git
+cd gitignoregen
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Template Sources
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Templates are based on the official [github/gitignore](https://github.com/github/gitignore) repository.
 
-## Learn More
+## License
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT
